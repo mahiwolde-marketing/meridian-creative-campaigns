@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian — Creative Campaigns &amp; Experiential Direction</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2311211b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23c29b57'/%3E%3C/svg%3E" />
+  <meta name="description" content="Meridian is a creative campaign and experiential agency producing out-of-home statements, architectural pop-ups, editorial films, and cultural product launches." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Meridian Home">
+        <span class="brand-line"></span>
+        <span>MERIDIAN</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#archive">Campaign Archive</a>
+        <a href="#direction">Before / After</a>
+        <a href="#book">Book a Pitch</a>
+      </nav>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#archive">Campaign Archive</a>
+      <a href="#direction">Before / After</a>
+      <a href="#book">Book a Pitch</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Creative Direction · Spatial · Film</p>
+          <h1 class="hero-title">Campaigns people <em>remember</em> after they scroll past.</h1>
+          <p class="hero-subtitle">We direct physical installations, out-of-home monoliths, and launch films for brands seeking cultural presence instead of fleeting impressions.</p>
+          <div class="hero-actions">
+            <a href="#archive" class="btn btn-brass">View Campaign Archive</a>
+            <a href="#direction" class="btn btn-outline-light">Inspect Direction Craft</a>
+          </div>
+          <div class="hero-meta">
+            <span>Addis Ababa</span>
+            <span class="sep">·</span>
+            <span>Milan</span>
+            <span class="sep">·</span>
+            <span>London</span>
+          </div>
+        </div>
+
+        <figure class="hero-pavilion" id="hero-pavilion" aria-label="Architectural exhibition pavilion illustration">
+          <svg viewBox="0 0 600 500" role="img" aria-labelledby="meridian-hero-title">
+            <title id="meridian-hero-title">Minimalist forest green gallery pavilion with brass pendant lighting and warm ivory monolith</title>
+            <defs>
+              <linearGradient id="merSky" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#0D1914"/>
+                <stop offset="100%" stop-color="#1A3229"/>
+              </linearGradient>
+              <radialGradient id="merGlow" cx="50%" cy="40%" r="48%">
+                <stop offset="0%" stop-color="#E8CFA0" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#C29B57" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="600" height="500" rx="6" fill="url(#merSky)"/>
+            <!-- Architectural fluted wall bands -->
+            <g opacity="0.14" stroke="#F2ECE1" stroke-width="1">
+              <line x1="60" y1="0" x2="60" y2="500"/>
+              <line x1="120" y1="0" x2="120" y2="500"/>
+              <line x1="180" y1="0" x2="180" y2="500"/>
+              <line x1="420" y1="0" x2="420" y2="500"/>
+              <line x1="480" y1="0" x2="480" y2="500"/>
+              <line x1="540" y1="0" x2="540" y2="500"/>
+            </g>
+            <!-- Ambient pendant glow -->
+            <circle cx="300" cy="220" r="190" fill="url(#merGlow)" data-parallax="0.6"/>
+            <!-- Floor perspective -->
+            <polygon points="0,390 600,390 600,500 0,500" fill="#0B1511"/>
+            <line x1="0" y1="390" x2="600" y2="390" stroke="#C29B57" stroke-opacity="0.35"/>
+            <!-- Archway -->
+            <g data-parallax="0.25">
+              <path d="M168 390 L168 188 A132 132 0 0 1 432 188 L432 390 Z" fill="#162922" stroke="#C29B57" stroke-opacity="0.45" stroke-width="1.2"/>
+              <rect x="216" y="138" width="168" height="252" fill="#F2ECE1"/>
+              <rect x="234" y="160" width="132" height="176" fill="#1D332B"/>
+              <circle cx="300" cy="240" r="36" fill="#C29B57"/>
+              <path d="M264 336 Q300 264 336 336 Z" fill="#F2ECE1" opacity="0.9"/>
+              <text x="300" y="366" text-anchor="middle" fill="#11211B" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="2.4">EXHIBITION 06</text>
+            </g>
+            <!-- Brass pendant lamp -->
+            <g data-parallax="0.9">
+              <line x1="300" y1="0" x2="300" y2="92" stroke="#C29B57" stroke-width="1.4"/>
+              <path d="M268 106 Q300 76 332 106 Z" fill="#C29B57"/>
+              <ellipse cx="300" cy="107" rx="32" ry="5" fill="#F6E5C0"/>
+            </g>
+            <!-- Side plinth -->
+            <g data-parallax="0.45">
+              <rect x="78" y="316" width="66" height="86" fill="#233C32" stroke="#C29B57" stroke-opacity="0.35"/>
+              <circle cx="111" cy="296" r="18" fill="#D4C7B1"/>
+            </g>
+          </svg>
+          <figcaption class="hero-caption">
+            <span>Installation study — Pavilion IV</span>
+            <span>Move cursor to shift light</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dark">Selected Campaigns · 2024–2026</p>
+            <h2 class="section-title dark">Campaign monograph archive</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter campaigns by format">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All (6)</button>
+            <button type="button" class="filter-pill" data-filter="ooh" role="tab" aria-selected="false">Out-of-Home</button>
+            <button type="button" class="filter-pill" data-filter="experiential" role="tab" aria-selected="false">Experiential</button>
+            <button type="button" class="filter-pill" data-filter="launch" role="tab" aria-selected="false">Product Launch</button>
+            <button type="button" class="filter-pill" data-filter="film" role="tab" aria-selected="false">Editorial Film</button>
+          </div>
+        </div>
+
+        <div class="archive-grid" id="archive-grid"></div>
+      </div>
+    </section>
+
+    <section class="direction-section" id="direction">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Craft Comparison</p>
+            <h2 class="section-title">From raw concept brief to finished direction</h2>
+          </div>
+          <p class="section-copy narrow">Drag the divider (or use the slider below) to compare our initial wireframe brief against the final campaign art direction shipped across street posters and digital OOH.</p>
+        </div>
+
+        <div class="compare-frame" id="compare-frame">
+          <!-- AFTER layer (Finished art direction) -->
+          <div class="compare-layer compare-after" aria-label="Final campaign art direction">
+            <svg viewBox="0 0 1100 500" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="afterBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#173127"/>
+                  <stop offset="60%" stop-color="#0E1C16"/>
+                  <stop offset="100%" stop-color="#2B241A"/>
+                </linearGradient>
+              </defs>
+              <rect width="1100" height="500" fill="url(#afterBg)"/>
+              <circle cx="805" cy="245" r="190" fill="#C29B57" opacity="0.92"/>
+              <circle cx="805" cy="245" r="126" fill="#11211B"/>
+              <path d="M680 355 Q805 160 930 355 Z" fill="#F2ECE1" opacity="0.95"/>
+              <text x="90" y="128" fill="#C29B57" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="3.5">FINAL DIRECTION · AUTUMN EDITION</text>
+              <text x="86" y="246" fill="#F2ECE1" font-family="Playfair Display, Georgia, serif" font-size="96" font-style="italic">Stillness</text>
+              <text x="86" y="330" fill="#F2ECE1" font-family="Playfair Display, Georgia, serif" font-size="88">in Motion.</text>
+              <line x1="90" y1="366" x2="460" y2="366" stroke="#C29B57" stroke-width="1.5"/>
+              <text x="90" y="408" fill="#D5CCB9" font-family="Plus Jakarta Sans, sans-serif" font-size="18">Backlit limestone monoliths · 18 cultural districts · Film &amp; print</text>
+              <rect x="90" y="432" width="144" height="10" fill="#C29B57"/>
+            </svg>
+          </div>
+
+          <!-- BEFORE layer (Raw wireframe brief) -->
+          <div class="compare-layer compare-before" id="compare-before" aria-label="Raw concept wireframe brief">
+            <svg viewBox="0 0 1100 500" preserveAspectRatio="xMidYMid slice">
+              <rect width="1100" height="500" fill="#E8E3D9"/>
+              <g stroke="#8C8375" stroke-width="1" stroke-dasharray="6 6" opacity="0.55">
+                <line x1="86" y1="0" x2="86" y2="500"/>
+                <line x1="560" y1="0" x2="560" y2="500"/>
+                <line x1="1014" y1="0" x2="1014" y2="500"/>
+                <line x1="0" y1="100" x2="1100" y2="100"/>
+                <line x1="0" y1="420" x2="1100" y2="420"/>
+              </g>
+              <rect x="615" y="55" width="380" height="380" fill="none" stroke="#5A5349" stroke-width="2" stroke-dasharray="10 6"/>
+              <line x1="615" y1="55" x2="995" y2="435" stroke="#5A5349" stroke-width="1" opacity="0.4"/>
+              <line x1="995" y1="55" x2="615" y2="435" stroke="#5A5349" stroke-width="1" opacity="0.4"/>
+              <text x="805" y="250" text-anchor="middle" fill="#464038" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2">[ KEY VISUAL PLACEHOLDER ]</text>
+
+              <text x="90" y="132" fill="#464038" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2">STAGE 01 · ROUGH CONCEPT BRIEF</text>
+              <rect x="86" y="176" width="410" height="72" fill="none" stroke="#464038" stroke-width="1.5"/>
+              <text x="108" y="222" fill="#2A2622" font-family="IBM Plex Mono, monospace" font-size="24">HEADLINE: "Stillness / Motion"</text>
+              <rect x="86" y="270" width="350" height="58" fill="none" stroke="#464038" stroke-width="1.5"/>
+              <text x="108" y="306" fill="#464038" font-family="IBM Plex Mono, monospace" font-size="15">NOTE: keep serif expressive, minimal</text>
+              <text x="90" y="388" fill="#5A5349" font-family="IBM Plex Mono, monospace" font-size="14">TODO: dusk palette + brass accent test</text>
+              <text x="90" y="416" fill="#5A5349" font-family="IBM Plex Mono, monospace" font-size="14">FORMAT: 16:9 outdoor lightbox / print</text>
+            </svg>
+          </div>
+
+          <div class="compare-handle" id="compare-handle" aria-hidden="true">
+            <span class="handle-grip">↔</span>
+          </div>
+          <span class="compare-badge badge-left">01 Concept Brief</span>
+          <span class="compare-badge badge-right">02 Final Direction</span>
+          <input type="range" class="compare-range" id="compare-range" min="10" max="90" value="46" aria-label="Adjust before and after art direction comparison" />
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="book">
+      <div class="container booking-grid">
+        <div>
+          <p class="eyebrow dark">Commission a Campaign</p>
+          <h2 class="section-title dark">Book a chemistry &amp; pitch session</h2>
+          <p class="section-copy dark">Share the shape of your next cultural moment in three quick steps. We respond with relevant director reels and availability within 48 hours.</p>
+          <div class="studio-facts">
+            <div><strong>38</strong><span>Global cities activated</span></div>
+            <div><strong>6–12 wks</strong><span>Typical production arc</span></div>
+            <div><strong>Q2 2027</strong><span>Next open pitch window</span></div>
+          </div>
+        </div>
+
+        <div class="pitch-card" id="pitch-card">
+          <div class="step-indicator" id="step-indicator">
+            <span class="is-active">1. Format</span>
+            <span>2. Timing &amp; Band</span>
+            <span>3. Contact</span>
+          </div>
+
+          <form id="pitch-form" novalidate>
+            <!-- Step 1 -->
+            <div class="pitch-step" data-step="1">
+              <p class="step-prompt">Which campaign format fits best?</p>
+              <div class="choice-grid">
+                <button type="button" class="choice-btn is-selected" data-field="format" data-val="Out-of-Home Statement">Out-of-Home Statement</button>
+                <button type="button" class="choice-btn" data-field="format" data-val="Experiential Pop-Up">Experiential Pop-Up</button>
+                <button type="button" class="choice-btn" data-field="format" data-val="Product Launch World">Product Launch World</button>
+                <button type="button" class="choice-btn" data-field="format" data-val="Editorial Film &amp; Stills">Editorial Film &amp; Stills</button>
+              </div>
+              <div class="step-actions">
+                <button type="button" class="btn btn-dark" data-goto="2">Continue →</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="pitch-step" data-step="2" hidden>
+              <p class="step-prompt">Preferred launch window &amp; production band</p>
+              <div class="choice-grid compact">
+                <button type="button" class="choice-btn is-selected" data-field="window" data-val="Q2 2027">Q2 2027</button>
+                <button type="button" class="choice-btn" data-field="window" data-val="Q3 2027">Q3 2027</button>
+                <button type="button" class="choice-btn" data-field="window" data-val="Flexible / Exploratory">Flexible</button>
+              </div>
+              <p class="step-subprompt">Estimated production band</p>
+              <div class="choice-grid compact">
+                <button type="button" class="choice-btn" data-field="budget" data-val="$25k – $50k">$25k – $50k</button>
+                <button type="button" class="choice-btn is-selected" data-field="budget" data-val="$50k – $120k">$50k – $120k</button>
+                <button type="button" class="choice-btn" data-field="budget" data-val="$120k+">$120k+</button>
+              </div>
+              <div class="step-actions">
+                <button type="button" class="btn btn-ghost-dark" data-goto="1">← Back</button>
+                <button type="button" class="btn btn-dark" data-goto="3">Continue →</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="pitch-step" data-step="3" hidden>
+              <p class="step-prompt">Where should we send our director deck?</p>
+              <div class="field-group">
+                <label for="pt-name">Name</label>
+                <input type="text" id="pt-name" required placeholder="Hanna Girma" />
+              </div>
+              <div class="field-group">
+                <label for="pt-email">Work email</label>
+                <input type="email" id="pt-email" required placeholder="hanna@brand.com" />
+              </div>
+              <div class="field-group">
+                <label for="pt-note">One-line brief (optional)</label>
+                <input type="text" id="pt-note" placeholder="Autumn fragrance launch in three cities" />
+              </div>
+              <p class="form-error" id="pitch-error" role="alert"></p>
+              <div class="step-actions">
+                <button type="button" class="btn btn-ghost-dark" data-goto="2">← Back</button>
+                <button type="submit" class="btn btn-brass-solid">Request Pitch Session</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="pitch-receipt" id="pitch-receipt" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">MERIDIAN</span>
+      <span class="footer-note">Interactive creative campaign demo · vanilla HTML, CSS &amp; JavaScript</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Monograph Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+      <button type="button" class="lb-close" id="lb-close" aria-label="Close monograph">✕</button>
+      <div class="lb-body" id="lb-body"></div>
+      <div class="lb-nav">
+        <button type="button" class="btn btn-outline-light btn-sm" id="lb-prev">← Previous</button>
+        <span class="lb-counter" id="lb-counter">01 / 06</span>
+        <button type="button" class="btn btn-brass btn-sm" id="lb-next">Next Campaign →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
